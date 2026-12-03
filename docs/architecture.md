@@ -47,3 +47,21 @@ directory before resubscribing. Temporary staging paths are omitted.
 FTP/FTPS, SFTP, cloud drivers, resumable transfers, mirroring, incremental backups,
 and ecosystem-specific adapters are outside this build's API. An app can inject or mount
 an independent implementation of `IPortalStorage`.
+
+## Provider choices
+
+| Project | License | Relevance to Portal |
+| --- | --- | --- |
+| [System.IO](https://learn.microsoft.com/dotnet/api/system.io) | [.NET runtime license](https://github.com/dotnet/runtime/blob/main/LICENSE.TXT) | Local streams, filesystem metadata and file change notifications. |
+| [System.IO.Abstractions](https://github.com/TestableIO/System.IO.Abstractions) | MIT | A testable facade for the filesystem. Portal instead exposes an asynchronous storage interface and an in-memory provider that share the same contract. |
+| [Zio](https://github.com/xoofx/zio) | BSD-2-Clause | Virtual filesystem design and path mapping. Portal keeps mounts explicit and leaves provider capabilities visible to callers. |
+| [FluentFTP](https://github.com/robinrodricks/FluentFTP) | MIT | Candidate for an optional FTP/FTPS provider. Validate server TLS and separately test what rename and no-overwrite semantics each FTP server provides. |
+| [SSH.NET](https://github.com/sshnet/SSH.NET) | MIT | Candidate for an optional SFTP provider with explicit server host-key verification. |
+| [rclone](https://github.com/rclone/rclone) | MIT | Reference for cloud interoperability and preview-first synchronization. It runs as a separate command-line tool. |
+| [AWS SDK for .NET](https://github.com/aws/aws-sdk-net) | Apache-2.0 | Candidate for S3. Test conditional writes, pagination and multipart cleanup on supported endpoints. |
+| [Azure SDK for .NET](https://github.com/Azure/azure-sdk-for-net) | MIT | Candidate for Blob Storage. Blob prefixes and filesystem directories have different semantics. |
+| [Google Cloud Client Libraries for .NET](https://github.com/googleapis/google-cloud-dotnet) | Apache-2.0 | Candidate for Google Cloud Storage. Generation preconditions can guard object replacement. |
+| [SharpCompress](https://github.com/adamhathcock/sharpcompress) | MIT | Candidate for additional archive formats. Archive readers need entry-path validation and decompression limits. |
+
+Portal's core uses the .NET base class library. The candidates in this table are for
+independent optional providers and are not runtime dependencies of the core.
