@@ -6,7 +6,7 @@
 
 A .NET API for local, temporary and in-memory storage. Stream files between roots, preview one-way synchronization, and verify backups with SHA-256.
 
-[![Status](https://img.shields.io/badge/NuGet-not%20publicly%20listed-lightgrey)](https://github.com/sunmeat/portal)
+[![NuGet](https://img.shields.io/nuget/v/Sunmeat.Portal?label=NuGet)](https://www.nuget.org/packages/Sunmeat.Portal/)
 [![CI](https://github.com/sunmeat/portal/actions/workflows/ci.yml/badge.svg)](https://github.com/sunmeat/portal/actions/workflows/ci.yml)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/sunmeat/portal/blob/main/LICENSE)
 [![.NET](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010%20%7C%2011-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
@@ -16,7 +16,7 @@ A .NET API for local, temporary and in-memory storage. Stream files between root
 
 ## Install
 
-The project targets .NET 8–11. The package is not publicly listed in NuGet; the following command is intended for use once publicly available.
+The project targets .NET 8–11. Version **1.0.0** is available on NuGet.
 
 ```sh
 dotnet add package Sunmeat.Portal --version 1.0.0
@@ -98,7 +98,7 @@ Independent .NET libraries with a shared philosophy: simple APIs, modularity and
 | [Sunmeat.Forge](https://github.com/sunmeat/forge) | Synthetic data and test fixtures | [NuGet](https://www.nuget.org/packages/Sunmeat.Forge) |
 | [Sunmeat.Signal](https://github.com/sunmeat/signal) | Multichannel notifications | [NuGet](https://www.nuget.org/packages/Sunmeat.Signal) · [Extensions.DependencyInjection](https://www.nuget.org/packages/Sunmeat.Signal.Extensions.DependencyInjection) |
 | [Sunmeat.Vault](https://github.com/sunmeat/vault) | Cryptography and secret storage | [NuGet](https://www.nuget.org/packages/Sunmeat.Vault) |
-| [Sunmeat.Portal](https://github.com/sunmeat/portal) **(this project)** | File systems, storage and backups | Not publicly listed |
+| [Sunmeat.Portal](https://github.com/sunmeat/portal) **(this project)** | File systems, storage and backups | [NuGet](https://www.nuget.org/packages/Sunmeat.Portal/) |
 | [Sunmeat.Scribe](https://github.com/sunmeat/scribe) | Document generation and processing | In development |
 | [Sunmeat.Flux](https://github.com/sunmeat/flux) | In-process Mediator, CQRS and Event Bus | In development |
 | [Sunmeat.Synapse](https://github.com/sunmeat/synapse) | Unified AI API and model routing | In development |
