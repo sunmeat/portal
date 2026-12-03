@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>$(PortalFrameworks)</TargetFrameworks>
+    <PackageId>Sunmeat.Portal</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Олександр Загоруйко</Authors>
+    <Company>sunmeat.dev</Company>
+    <Description>Any file. Any storage. One gateway. File management, streaming, synchronization and verified backups for .NET.</Description>
+    <PackageTags>files;storage;filesystem;streaming;backup;synchronization</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://sunmeat.dev/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/sunmeat/portal</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>portal.png</PackageIcon>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <EnablePackageValidation>true</EnablePackageValidation>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Sunmeat.Portal.Tests" />
+    <None Include="../../README.md;../../README.uk.md;../../docs/portal.png" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

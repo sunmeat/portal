@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/Sunmeat.Portal/Sunmeat.Portal.csproj" />
+  <Project Path="tests/Sunmeat.Portal.Tests/Sunmeat.Portal.Tests.csproj" />
+  <Project Path="examples/QuickStart/QuickStart.csproj" />
+  <Project Path="benchmarks/Portal.Benchmarks/Portal.Benchmarks.csproj" />
+  <Project Path="tools/Portal.Cli/Portal.Cli.csproj" />
+</Solution>
