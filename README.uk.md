@@ -65,6 +65,10 @@ return text == "Hello, Portal!" ? 0 : 1;
 [Архітектура, гарантії та обмеження](https://github.com/sunmeat/portal/blob/main/docs/architecture.md)
 [Політика безпеки](https://github.com/sunmeat/portal/blob/main/SECURITY.md)
 
+### FTP та FTPS
+
+Для FTP, явного й неявного FTPS встановіть окремий пакет `Sunmeat.Portal.Ftp`. Типове з’єднання — FTPS із перевіркою сертифіката. Налаштування запису, приклад і обмеження наведено в [посібнику провайдера](https://github.com/sunmeat/portal/blob/main/docs/ftp.md).
+
 ## Збірка
 
 ```sh

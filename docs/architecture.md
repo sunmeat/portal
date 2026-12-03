@@ -44,7 +44,7 @@ Use `LocalStorage.WatchAsync` for best-effort change notifications on supported 
 Changes can be duplicated and overflow terminates the stream with an error. Rescan the
 directory before resubscribing. Temporary staging paths are omitted.
 
-FTP/FTPS, SFTP, cloud drivers, resumable transfers, mirroring, incremental backups,
+SFTP, cloud drivers, resumable transfers, mirroring, incremental backups,
 and ecosystem-specific adapters are outside this build's API. An app can inject or mount
 an independent implementation of `IPortalStorage`.
 
@@ -55,7 +55,7 @@ an independent implementation of `IPortalStorage`.
 | [System.IO](https://learn.microsoft.com/dotnet/api/system.io) | [.NET runtime license](https://github.com/dotnet/runtime/blob/main/LICENSE.TXT) | Local streams, filesystem metadata and file change notifications. |
 | [System.IO.Abstractions](https://github.com/TestableIO/System.IO.Abstractions) | MIT | A testable facade for the filesystem. Portal instead exposes an asynchronous storage interface and an in-memory provider that share the same contract. |
 | [Zio](https://github.com/xoofx/zio) | BSD-2-Clause | Virtual filesystem design and path mapping. Portal keeps mounts explicit and leaves provider capabilities visible to callers. |
-| [FluentFTP](https://github.com/robinrodricks/FluentFTP) | MIT | Candidate for an optional FTP/FTPS provider. Validate server TLS and separately test what rename and no-overwrite semantics each FTP server provides. |
+| [FluentFTP](https://github.com/robinrodricks/FluentFTP) | MIT | Used by the optional [FTP/FTPS adapter](https://github.com/sunmeat/portal/blob/main/docs/ftp.md). Rename and replacement semantics depend on the server. |
 | [SSH.NET](https://github.com/sshnet/SSH.NET) | MIT | Candidate for an optional SFTP provider with explicit server host-key verification. |
 | [rclone](https://github.com/rclone/rclone) | MIT | Reference for cloud interoperability and preview-first synchronization. It runs as a separate command-line tool. |
 | [AWS SDK for .NET](https://github.com/aws/aws-sdk-net) | Apache-2.0 | Candidate for S3. Test conditional writes, pagination and multipart cleanup on supported endpoints. |

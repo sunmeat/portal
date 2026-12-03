@@ -20,7 +20,7 @@ jobs:
             11.0.x
       - uses: actions/setup-python@v6
         with:
-          python-version: '3.x'
+          python-version: '3.12'
       - run: dotnet restore
       - run: dotnet format --verify-no-changes --no-restore
       - run: dotnet build -c Release --no-restore
@@ -39,6 +39,10 @@ jobs:
           ./scripts/check-readme.ps1
           ./scripts/check-package.ps1 artifacts
       - run: python scripts/check-consumer.py artifacts
+      - if: runner.os == 'Linux'
+        run: |
+          python -m pip install pyftpdlib==2.2.0 pyopenssl==26.5.1
+          python scripts/check-ftp.py artifacts
       - if: runner.os == 'Linux'
         uses: actions/upload-artifact@v4
         with:

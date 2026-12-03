@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>$(PortalFrameworks)</TargetFrameworks>
+    <PackageId>Sunmeat.Portal.Ftp</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Олександр Загоруйко</Authors>
+    <Company>sunmeat.dev</Company>
+    <Description>FTP and FTPS storage provider for Sunmeat.Portal.</Description>
+    <PackageTags>ftp;ftps;storage;streaming</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/sunmeat/portal</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>ftp.md</PackageReadmeFile>
+    <PackageIcon>portal.png</PackageIcon>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <EnablePackageValidation>true</EnablePackageValidation>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Sunmeat.Portal/Sunmeat.Portal.csproj" />
+    <PackageReference Include="FluentFTP" Version="55.1.0" />
+    <None Include="../../docs/ftp.md;../../docs/portal.png" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

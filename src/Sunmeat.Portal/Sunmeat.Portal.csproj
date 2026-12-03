@@ -19,6 +19,7 @@
   </PropertyGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Sunmeat.Portal.Tests" />
+    <InternalsVisibleTo Include="Sunmeat.Portal.Ftp" />
     <None Include="../../README.md;../../README.uk.md;../../docs/portal.png" Pack="true" PackagePath="/" />
   </ItemGroup>
 </Project>

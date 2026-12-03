@@ -65,6 +65,10 @@ return text == "Hello, Portal!" ? 0 : 1;
 [Architecture, guarantees and limits](https://github.com/sunmeat/portal/blob/main/docs/architecture.md)
 [Security policy](https://github.com/sunmeat/portal/blob/main/SECURITY.md)
 
+### FTP and FTPS
+
+Install `Sunmeat.Portal.Ftp` for FTP, explicit and implicit FTPS. The adapter uses a separate package and defaults to certificate-validated FTPS. See the [FTP provider guide](https://github.com/sunmeat/portal/blob/main/docs/ftp.md) for writable roots, usage, and protocol limits.
+
 ## Build
 
 ```sh
