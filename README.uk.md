@@ -6,7 +6,7 @@
 
 Єдиний API .NET для локального, тимчасового та оперативного сховищ. Підтримує потокове копіювання, попередній перегляд синхронізації та резервні копії з перевіркою SHA-256.
 
-[![Статус](https://img.shields.io/badge/NuGet-not%20publicly%20listed-lightgrey)](https://github.com/sunmeat/portal)
+[![NuGet](https://img.shields.io/nuget/v/Sunmeat.Portal?label=NuGet)](https://www.nuget.org/packages/Sunmeat.Portal/)
 [![CI](https://github.com/sunmeat/portal/actions/workflows/ci.yml/badge.svg)](https://github.com/sunmeat/portal/actions/workflows/ci.yml)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/sunmeat/portal/blob/main/LICENSE)
 [![.NET](https://img.shields.io/badge/.NET-8%20%7C%209%20%7C%2010%20%7C%2011-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
@@ -16,7 +16,7 @@
 
 ## Встановлення
 
-Проєкт збирається для .NET 8–11. Пакет ще не відображається в публічному каталозі NuGet; команда встановлення призначена для використання після публічного релізу.
+Проєкт збирається для .NET 8–11. Версія **1.0.0** доступна на NuGet.
 
 ```sh
 dotnet add package Sunmeat.Portal --version 1.0.0
@@ -98,7 +98,7 @@ dotnet pack src/Sunmeat.Portal/Sunmeat.Portal.csproj -c Release -o artifacts
 | [Sunmeat.Forge](https://github.com/sunmeat/forge) | Синтетичні та тестові дані | [NuGet](https://www.nuget.org/packages/Sunmeat.Forge) |
 | [Sunmeat.Signal](https://github.com/sunmeat/signal) | Багатоканальні сповіщення | [NuGet](https://www.nuget.org/packages/Sunmeat.Signal) · [Extensions.DependencyInjection](https://www.nuget.org/packages/Sunmeat.Signal.Extensions.DependencyInjection) |
 | [Sunmeat.Vault](https://github.com/sunmeat/vault) | Криптографія та зберігання секретів | [NuGet](https://www.nuget.org/packages/Sunmeat.Vault) |
-| [Sunmeat.Portal](https://github.com/sunmeat/portal) **(цей проєкт)** | Файлові системи, сховища та резервні копії | Не в публічному каталозі |
+| [Sunmeat.Portal](https://github.com/sunmeat/portal) **(цей проєкт)** | Файлові системи, сховища та резервні копії | [NuGet](https://www.nuget.org/packages/Sunmeat.Portal/) |
 | [Sunmeat.Scribe](https://github.com/sunmeat/scribe) | Створення та обробка документів | У розробці |
 | [Sunmeat.Flux](https://github.com/sunmeat/flux) | Внутрішньопроцесний Mediator, CQRS та Event Bus | У розробці |
 | [Sunmeat.Synapse](https://github.com/sunmeat/synapse) | Єдиний API для ШІ та маршрутизація моделей | У розробці |
